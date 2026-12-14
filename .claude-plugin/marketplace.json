@@ -1,0 +1,12 @@
+{
+  "name": "hostingless-plugins",
+  "description": "Conectores y herramientas de HostingLess para Claude.",
+  "owner": { "name": "HostingLess" },
+  "plugins": [
+    {
+      "name": "hostingless",
+      "source": "./hostingless",
+      "description": "Revisa, edita y publica tus webs y blogs alojados en HostingLess."
+    }
+  ]
+}

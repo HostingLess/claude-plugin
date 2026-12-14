@@ -1,0 +1,15 @@
+{
+  "name": "hostingless",
+  "displayName": "HostingLess",
+  "version": "1.0.0",
+  "description": "Edita páginas y entradas de blog en HostingLess, revisa el historial y publica los cambios que apruebes.",
+  "author": {
+    "name": "HostingLess",
+    "url": "https://hostingless.net/"
+  },
+  "homepage": "https://hostingless.net/es/",
+  "privacyPolicyUrl": "https://hostingless.net/es/legal/privacidad",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "UNLICENSED",
+  "keywords": ["hostingless", "web", "blog", "seo"]
+}

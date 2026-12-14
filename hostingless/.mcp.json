@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hostingless": {
+      "type": "http",
+      "url": "https://mcp.hostingless.net/mcp"
+    }
+  }
+}
