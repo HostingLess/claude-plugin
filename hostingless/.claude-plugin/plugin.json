@@ -1,13 +1,17 @@
 {
   "name": "hostingless",
   "displayName": "HostingLess",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Edita páginas y entradas de blog en HostingLess, revisa el historial y publica los cambios que apruebes.",
   "author": {
     "name": "HostingLess",
     "url": "https://hostingless.net/"
   },
   "homepage": "https://hostingless.net/es/",
+  "repository": "https://github.com/HostingLess/claude-plugin",
+  "documentationUrl": "https://github.com/HostingLess/claude-plugin/blob/main/hostingless/README.md",
+  "supportUrl": "https://hostingless.net/es/contacto",
+  "termsOfServiceUrl": "https://hostingless.net/es/legal/condiciones",
   "privacyPolicyUrl": "https://hostingless.net/es/legal/privacidad",
   "icon": "./.claude-plugin/icon.png",
   "license": "UNLICENSED",
